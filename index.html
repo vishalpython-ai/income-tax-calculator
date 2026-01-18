@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Income Tax Computation – FY 2025-26</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>
+Income Tax Computation Statement<br>
+<span>FY 2025-26 | AY 2026-27 (New Regime)</span>
+</h2>
+
+<div class="container">
+
+<h3>Employee Details</h3>
+<input type="text" placeholder="Employee Name" id="empName">
+<input type="text" placeholder="PAN" id="pan">
+<input type="text" placeholder="Employer Name" id="employer">
+<input type="text" placeholder="Employer TAN" id="tan">
+
+<h3>Income Details</h3>
+<input type="number" placeholder="Gross Salary – Current Employer" id="currSalary">
+<input type="number" placeholder="Gross Salary – Previous Employer" id="prevSalary">
+<input type="number" placeholder="Income from Other Sources" id="otherSources">
+
+<h3>Deductions</h3>
+<input type="number" placeholder="Employer NPS Contribution u/s 80CCD(2)" id="npsDeduction">
+
+<h3>TDS Details</h3>
+<input type="number" placeholder="TDS – Current Employer" id="tdsCurrent">
+<input type="number" placeholder="TDS – Previous Employer" id="tdsPrevious">
+
+<!-- ONLY CALCULATE BUTTON -->
+<div class="btn-center">
+  <button onclick="calculateTax()">Calculate</button>
+</div>
+
+</div>
+
+<!-- RESULT (REPORT) -->
+<div id="result" class="result" style="display:none;"></div>
+
+<!-- FOOTER NOTE (Marathi Message) -->
+<div id="footerNote" style="display:none;">
+  <strong>नोंद:</strong><br>
+  वेतन निश्चिती, निवृत्तीवेतन विषयक बाबी, सामान्य भविष्य निर्वाह निधी (GPF),
+  समूह विमा योजना (GIS), कर्जावरील व्याज गणना तसेच इतर
+  ऑनलाईन अथवा ऑफलाईन शासकीय कामकाजासंबंधी
+  कोणत्याही प्रकारच्या अधिकृत सहाय्य किंवा स्पष्टीकरणासाठी
+  खालील ई-मेल पत्त्यावर संपर्क साधावा –
+  <a href="mailto:90.vishal.pawar@gmail.com">90.vishal.pawar@gmail.com</a>.
+</div>
+
+<!-- PRINT BUTTON (VERY BOTTOM) -->
+<div class="btn-center">
+  <button id="printBtn" onclick="window.print()" style="display:none;">
+    Print Report
+  </button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
